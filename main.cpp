@@ -5,9 +5,9 @@
 using namespace std;
 
 
-
 int main() {
     fastio;
     cout << "hello spring camp ";
+    cout << "Hi there!";
     return 0;
 }
