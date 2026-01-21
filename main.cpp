@@ -8,6 +8,14 @@ using namespace std;
 
 int main() {
     fastio;
-    cout << "hello spring camp ";
+    for (int i=0; i<10; i++) {
+        for (int j=i; j<10; j++) {
+            cout << " ";
+        }
+        for (int j=9-i; j<10; j++) {
+            cout << "*";
+        }
+        cout << "\n";
+    }
     return 0;
 }
